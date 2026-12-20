@@ -1,0 +1,33 @@
+# Build directories & artifacts
+build/
+out/
+cmake-build-*/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# CMake / FetchContent cache
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+_deps/
+
+# IDE & Editor files
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Runtime generated data (Day 4 best lap persistence)
+best_lap.txt
